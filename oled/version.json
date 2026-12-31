@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.2-OLED",
+    "version":  "1.3.3-OLED",
     "channel":  "oled",
     "url":  "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
-    "size":  1510336,
-    "md5":  "0373e536e66d32c12223c6c42e73d570",
+    "size":  1510448,
+    "md5":  "bbebfce6aba35d21c92585d86680f907",
     "notes":  ""
 }
