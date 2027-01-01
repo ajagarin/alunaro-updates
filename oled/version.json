@@ -1,8 +1,8 @@
 {
-  "version": "1.3.7-OLED",
+  "version": "1.3.9-OLED",
   "channel": "oled",
   "url": "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
-  "size": 1514944,
-  "md5": "5c311b3374bf0c3ede2cb37dbdead513",
-  "notes": "spremenjen prikaz wifi signala"
+  "size": 1518816,
+  "md5": "d0b15f9121d005ac756da9cb12186dbe",
+  "notes": "nastavljanje svetlosti displeja za normalen in zatemnjen način"
 }
