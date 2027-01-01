@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.5-OLED",
-    "channel":  "oled",
-    "url":  "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
-    "size":  1513520,
-    "md5":  "aae4aeb6f01d6867bfab346c8ca0be60",
-    "notes":  ""
+  "version": "1.3.5-OLED",
+  "channel": "oled",
+  "url": "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
+  "size": 1513520,
+  "md5": "aae4aeb6f01d6867bfab346c8ca0be60",
+  "notes": "Stolpec napredka posodobitve tudi v aplikaciji."
 }
