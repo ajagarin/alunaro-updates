@@ -1,8 +1,8 @@
 {
-  "version": "1.3.9-OLED",
+  "version": "1.4.0-OLED",
   "channel": "oled",
   "url": "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
-  "size": 1518816,
-  "md5": "d0b15f9121d005ac756da9cb12186dbe",
+  "size": 1519664,
+  "md5": "90c2f94778808309b56f83d61d52894a",
   "notes": "nastavljanje svetlosti displeja za normalen in zatemnjen način"
 }
