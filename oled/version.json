@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6-OLED",
+  "version": "1.3.7-OLED",
   "channel": "oled",
   "url": "https://raw.githubusercontent.com/ajagarin/alunaro-updates/main/oled/WakeUpLight_Alunaro.ino.bin",
-  "size": 1513520,
-  "md5": "6779ee902c7c8dab4042d083a55edeaf",
-  "notes": "Gumb Preveri zdaj je vedno na voljo. Novo geslo za lokalno nalaganje."
+  "size": 1514944,
+  "md5": "5c311b3374bf0c3ede2cb37dbdead513",
+  "notes": "spremenjen prikaz wifi signala"
 }
